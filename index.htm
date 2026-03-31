@@ -1,0 +1,197 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atendimento Premium</title>
+
+<style>
+body{margin:0;font-family:Arial;background:#f4f6f8;}
+
+header{
+background:linear-gradient(rgba(255,255,255,0.7),rgba(255,255,255,0.7)),
+url('photo-1556742049-0cfed4f6a45d');
+background-size:cover;
+background-position:center;
+text-align:center;
+padding:120px 20px;
+}
+
+h1{font-size:46px;margin:0;color:#000;}
+p{font-size:20px;color:#333;margin:15px 0;}
+
+.btn{
+background:#25D366;
+color:#fff;
+padding:18px 40px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+font-size:18px;
+display:inline-block;
+margin:10px;
+animation:pulse 1.3s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.08);}
+100%{transform:scale(1);}
+}
+
+.counter{
+background:#25D366;
+color:#fff;
+box-shadow:0 0 15px rgba(37,211,102,0.9);
+font-size:18px;
+font-weight:bold;
+animation:pulse 1.2s infinite;
+padding:10px 15px;
+border-radius:8px;
+display:inline-block;
+margin-top:15px;
+}
+
+.section{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+text-align:center;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.box{
+background:#fff;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.review{
+background:#fff;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:#fff;
+width:70px;
+height:70px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+font-size:32px;
+text-decoration:none;
+animation:pulse 1.3s infinite;
+}
+
+</style>
+
+<script>
+let count=8;
+setInterval(()=>{
+ count+=Math.floor(Math.random()*2);
+ document.getElementById("c").innerText=count+" pessoas sendo atendidas agora 🔥";
+},3000);
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>ATENDIMENTO RÁPIDO ONLINE</h1>
+<p>Pagamento na entrega • 100% Seguro e discreto • 24 horas</p>
+
+<div id="c" class="counter">8 pessoas sendo atendidas agora 🔥</div>
+
+<br>
+
+<a class="btn" href="https://api.whatsapp.com/send/?phone=5513991935747&text=preciso+de+atendimento%21&type=phone_number&app_absent=0">💬 FALAR COM SUPORTE</a>
+<a class="btn" href="https://api.whatsapp.com/send/?phone=5513991935747&text=preciso+de+atendimento%21&type=phone_number&app_absent=0">📲 PRECISO DE ATENDIMENTO</a>
+
+</header>
+
+<div class="section">
+<h2>Vantagens</h2>
+
+<div class="grid">
+<div class="box"><h3>Rápido</h3><p>Atendimento imediato via WhatsApp.</p></div>
+<div class="box"><h3>Seguro</h3><p>Seus dados protegidos.</p></div>
+<div class="box"><h3>Prático</h3><p>Resolva tudo sem sair de casa.</p></div>
+</div>
+
+</div>
+
+<div class="section">
+<h2>Clientes satisfeitos</h2>
+
+<div class="grid">
+<div class="review">"Muito rápido, gostei demais!"</div>
+<div class="review">"Atendimento excelente."</div>
+<div class="review">"Resolvi tudo em minutos."</div>
+</div>
+
+</div>
+
+<a class="whatsapp" href="https://api.whatsapp.com/send/?phone=5513991935747&text=preciso+de+atendimento%21&type=phone_number&app_absent=0">💬</a>
+
+
+
+<div class="section">
+<h2>Por que escolher nosso atendimento?</h2>
+<div class="grid">
+<div class="box"><h3>Atendimento Humanizado</h3><p>Equipe preparada para te ajudar com atenção total.</p></div>
+<div class="box"><h3>Resposta Imediata</h3><p>Sem filas, você é atendido na hora.</p></div>
+<div class="box"><h3>Disponível 24h</h3><p>Atendimento todos os dias, a qualquer hora.</p></div>
+<div class="box"><h3>Confiança</h3><p>Centenas de clientes atendidos com sucesso.</p></div>
+</div>
+</div>
+
+
+
+
+
+<div style="text-align:center;margin:40px 0;">
+<a class="btn" href="https://api.whatsapp.com/send/?phone=5513991935747&text=preciso+de+atendimento%21&type=phone_number&app_absent=0">💬 ATENDIMENTO IMEDIATO!</a>
+<a class="btn" href="https://api.whatsapp.com/send/?phone=5513991935747&text=preciso+de+atendimento%21&type=phone_number&app_absent=0">📲 FALAR AGORA!</a>
+</div>
+
+<footer style="background:#111;color:#fff;text-align:center;padding:25px;">
+<p>© 2026 Atendimento Online</p>
+<p>WhatsApp: (13) 99193-5747</p>
+<p>
+<a href="#" onclick="document.getElementById('priv').style.display='block'" style="color:#ccc;">Política de Privacidade</a> |
+<a href="#" onclick="document.getElementById('term').style.display='block'" style="color:#ccc;">Termos de Uso</a>
+</p>
+</footer>
+
+<div id="priv" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);">
+<div style="background:#fff;margin:10% auto;padding:20px;max-width:500px;">
+<h2>Política de Privacidade</h2>
+<p>Seus dados são coletados apenas para atendimento e não são compartilhados com terceiros, conforme LGPD.</p>
+<button onclick="document.getElementById('priv').style.display='none'">Fechar</button>
+</div>
+</div>
+
+<div id="term" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);">
+<div style="background:#fff;margin:10% auto;padding:20px;max-width:500px;">
+<h2>Termos de Uso</h2>
+<p>Ao utilizar este site, você concorda com nossos termos e condições de uso.</p>
+<button onclick="document.getElementById('term').style.display='none'">Fechar</button>
+</div>
+</div>
+
+</body>
+</html>
